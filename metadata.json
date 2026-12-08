@@ -1,0 +1,6 @@
+{
+  "name": "Luxhaven Realty",
+  "description": "Luxhaven Realty — Luxury real estate showcase, private property portfolio, tour concierge, and owner content studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
